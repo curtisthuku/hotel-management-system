@@ -2,7 +2,7 @@
 
 A portfolio-ready hotel reservation and management web application built with **HTML5, CSS3, JavaScript, PHP 8.3 and MySQL/MariaDB**.
 
-> This is a reconstructed portfolio project based on the requested school-project concept. It is not a recovery of the original files lost from the physical drive. All seeded customer names, emails, phone values and reservations are fictional demonstration data.
+> 
 
 ## Features
 
