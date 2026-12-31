@@ -1,6 +1,10 @@
 # Acacia Grand Hotel Management System
 
+<<<<<<< Updated upstream
 A portfolio-ready hotel reservation and management web application built with **HTML5, CSS3, JavaScript, PHP 8.3 and MySQL/MariaDB**. 
+=======
+A portfolio-ready hotel reservation and management web application built with **HTML5, CSS3, JavaScript, PHP 8.3 and MySQL/MariaDB**.
+>>>>>>> Stashed changes
 ## Features
 ### Customer portal
 - Customer registration and secure sign-in/sign-out.
